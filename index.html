@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twisha's Memory Gallery</title>
+    <link href="templatemo-3d-coverflow.css" rel="stylesheet">
+<!--
+
+TemplateMo 595 3d coverflow
+
+https://templatemo.com/tm-595-3d-coverflow
+
+-->
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <a href="#home" class="logo-container">
+            <div class="logo">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect x="10" y="25" width="15" height="50" fill="url(#grad1)" transform="rotate(-15 17.5 50)" />
+                    <rect x="35" y="15" width="15" height="70" fill="url(#grad1)" />
+                    <rect x="60" y="25" width="15" height="50" fill="url(#grad1)" transform="rotate(15 67.5 50)" />
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="url(#grad1)" stroke-width="2" opacity="0.5" />
+                </svg>
+            </div>
+            <div class="logo-text">Twisha's Gallery</div>
+        </a>
+        
+        <nav class="main-menu" id="mainMenu">
+            <a href="#home" class="menu-item active">Home</a>
+            <a href="#about" class="menu-item">About</a>
+            <a href="#story" class="menu-item">Our Story</a>
+        </nav>
+        
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="section">
+        <div class="coverflow-wrapper">
+            <div class="info">
+                <h2 id="current-title">Our First Date</h2>
+                <p id="current-description">The beginning of our beautiful journey together</p>
+            </div>
+
+                <div class="coverflow-container" tabindex="0">
+                    <div class="coverflow" id="coverflow">
+                        <div class="coverflow-item" data-index="0">
+                            <a href="https://drive.google.com/drive/folders/18a7Xl5mAqYvAtG4CLgxT2Qko0IgEZDZ4?usp=sharing" target="_blank">
+                                <div class="cover image-loading">
+                                    <img src="images/Pretty_little_baby.png" alt="Pretty little baby" loading="lazy">
+                                </div>
+                            </a>
+                            <div class="reflection"></div>
+                        </div>
+                        <div class="coverflow-item" data-index="1">
+                            <a href="https://drive.google.com/drive/folders/1q_TmXZVHPNnuYRaqKTyWGrRQo7jGvPK4?usp=sharing" target="_blank">
+                                <div class="cover image-loading">
+                                    <img src="images/Hot_n_Spicy.jpg" alt="Hot'n'Spicy" loading="lazy">
+                                </div>
+                            </a>
+                            <div class="reflection"></div>
+                        </div>
+                        <div class="coverflow-item" data-index="2">
+                            <a href="https://drive.google.com/drive/folders/1DJvb5AHf4q6GaXjjriwozDGUPODimgz3?usp=sharing" target="_blank">
+                                <div class="cover image-loading">
+                                    <img src="images/cool.jpg" alt="Kya cool hai hum" loading="lazy">
+                                </div>
+                            </a>
+                            <div class="reflection"></div>
+                        </div>
+                    </div>                <button class="nav-button prev" onclick="navigate(-1)">‹</button>
+                <button class="nav-button next" onclick="navigate(1)">›</button>
+
+                <div class="dots-container" id="dots"></div>
+                
+                <!-- Play/Pause Button -->
+                <button class="play-pause-button" id="playPauseBtn" onclick="toggleAutoplay()">
+                    <span class="play-icon">▶</span>
+                    <span class="pause-icon" style="display: none;">❚❚</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="about-content">
+            <div class="about-header">
+                <h2>Discover Twisha's Memories</h2>
+                <p>A special collection of our cherished moments and stories</p>
+            </div>
+            
+            <div class="about-main">
+                <div class="about-visual">
+                    <div class="showcase-display">
+                        <div class="showcase-main">
+                            <div class="corner-decoration top-left"></div>
+                            <div class="corner-decoration bottom-right"></div>
+                            
+                            <div class="showcase-logo">
+                                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="10" y="25" width="15" height="50" fill="white" transform="rotate(-15 17.5 50)" opacity="0.9" />
+                                    <rect x="35" y="15" width="15" height="70" fill="white" />
+                                    <rect x="60" y="25" width="15" height="50" fill="white" transform="rotate(15 67.5 50)" opacity="0.9" />
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="white" stroke-width="2" opacity="0.3" />
+                                </svg>
+                            </div>
+                            
+                            <h3 class="showcase-title">Twisha's Gallery</h3>
+                            <p class="showcase-subtitle">Our memories come alive in this interactive gallery</p>
+                            
+                            <div class="showcase-badges">
+                                <span class="badge">Beautiful</span>
+                                <span class="badge">Witty</span>
+                                <span class="badge">Smart</span>
+                                <span class="badge">Hot Headed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-info">
+                    <h3>Most Cherished Memories of You</h3>
+                    <p>This gallery is very special to me, not just because it has you in it, showcasing beautiful moments that have been encarved in my heart. Each image tells a story of love, adventure, and happiness.</p>
+                    <p>I want you to remember our beautiful journey together and because its gonna get hard to keep up we will be creating many more, where every picture brings back the warmth of our shared experiences.</p>
+                    
+                    <ul class="feature-list">
+                        <li>Requesting return of all borrowed kisses from the memory cache</li>
+                        <li>Love algorithm initiated by you; system error not applicable</li>
+                        <li>Upon detection of gaze interface, execute kiss protocol</li>
+                        <li>System requires emotional and physical updates from your interface</li>
+                        <li>Fell for you with the velocity of cascading data streams</li>
+                    </ul>
+                    
+                    <a href="#story" class="cta-button">
+                        Read Our Story
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="stats-section">
+                <div class="stat-item">
+                    <div class="stat-number">∞</div>
+                    <div class="stat-label">Memories</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">♥</div>
+                    <div class="stat-label">Love</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Special Links</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">Forever</div>
+                    <div class="stat-label">Together</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="section">
+        <div class="contact-content">
+            <div class="contact-header">
+                <h2>Our Story on Paper</h2>
+                <p>Every love story is beautiful, but ours is my favorite. Here are the stories we write together.</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info-section">
+                    <h3>Our Shared Stories</h3>
+                    <p>From the first hello to our dreams for the future, we've captured our journey in words. Each story is a piece of our hearts, written together and cherished forever.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Special Moments</h4>
+                                <p>Every page holds a memory, every word a promise</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Forever Yours</h4>
+                                <p>Twisha, this is just the beginning of our story</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                </div>
+                
+                <div class="contact-form-section">
+                    <div class="story-preview">
+                        <h3>Write Our Next Chapter</h3>
+                        <p>Every day with you is a new story waiting to be written. Let's continue creating memories together.</p>
+                        <div class="story-quote">
+                            "Matt Jaaaa" Kon bolegea I want to go but I want you to say donot goo - She leaves anyway.
+                        </div>
+                        <a href="https://docs.google.com/document/d/1C5TVoat3FxnAF2q3crEmsH9pvBvNzU7NbB_Daa_O0L0/edit?tab=t.0" target="_blank" rel="noopener noreferrer" class="submit-btn">Add to Our Story</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-copyright">
+                Made with ♥ for Twisha - Forever and Always
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top button -->
+    <div class="scroll-to-top" id="scrollToTop">
+        <span>↑</span>
+    </div>
+
+<script src="templatemo-3d-coverflow-scripts.js"></script>
+
+</body>
+</html>
